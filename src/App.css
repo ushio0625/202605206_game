@@ -1,0 +1,107 @@
+#root {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  background: #f4f7fb;
+  color: #1f2937;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+.game {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.game-panel {
+  width: min(100%, 480px);
+  padding: 32px;
+  border: 1px solid #d9e2ef;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgb(31 41 55 / 10%);
+  text-align: center;
+}
+
+.game-panel h1 {
+  margin: 0 0 24px;
+  font-size: 28px;
+}
+
+.reaction-area {
+  width: 100%;
+  min-height: 180px;
+  border: 0;
+  border-radius: 8px;
+  background: #e5edf7;
+  color: #1f2937;
+  cursor: pointer;
+  font-size: 32px;
+  font-weight: 700;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.reaction-area:disabled {
+  cursor: default;
+}
+
+.reaction-area-waiting {
+  background: #f8e7a1;
+}
+
+.reaction-area-clickable {
+  background: #34d399;
+  color: #052e1a;
+  transform: scale(1.02);
+}
+
+.reaction-area-tooEarly {
+  background: #fecaca;
+  color: #7f1d1d;
+}
+
+.result-list {
+  margin: 24px 0;
+  font-size: 18px;
+}
+
+.result-list p {
+  margin: 8px 0;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.button-row button {
+  min-width: 120px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.button-row button:disabled {
+  background: #9ca3af;
+  cursor: default;
+}
